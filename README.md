@@ -2,8 +2,9 @@
 
 Model how water and rock generate hydrogen and explore how dissolved H₂ and free gas move through a reservoir. The desktop app and guide are available in English and Dutch.
 
-[**Download Hydrogen Lab 1.20.9 for Linux x86-64** · ZIP, 102 MB](https://github.com/Sander1999/hydrogen-lab-linux/releases/download/v1.20.9/Hydrogen-Lab-Linux-1.20.9.zip)  
-[**Illustrated guide · Handleiding** · English & Nederlands, PDF](https://github.com/Sander1999/hydrogen-lab-linux/releases/download/v1.20.9/Hydrogen-Lab-1.20.9-NL-EN.pdf)
+[**Get the latest Linux x86-64 app and illustrated guide**](https://github.com/Sander1999/hydrogen-lab-linux/releases/latest)
+
+Under **Assets**, choose the ZIP named **Hydrogen-Lab-Linux** followed by the version number. It contains the desktop app, Python source and examples. GitHub’s automatic source archives contain only the repository files.
 
 ## Get started
 
@@ -29,10 +30,7 @@ De voorbeelden zitten in de app. Met **ⓘ** bekijk je de aannames en bronnen. D
 
 Use a Linux x86-64 desktop with glibc, X11 or XWayland, Python 3.9 or later with safe tar extraction, Tk or Zenity, CA certificates and OpenSSL 3. First launch requires internet access to set up a private runtime with open-DARTS 2.1.0 and IPhreeqc. The built-in 3D viewer works without ParaView.
 
-For updates, choose **Engines → Check for updates** or **Rekenprogramma’s → Controleer op updates**. The built-in updater verifies the publisher signature automatically. For a manual installation, use the application ZIP linked above.
-
-Application ZIP SHA-256  
-`66c8e83af154d74413d103501f4c008193d133e05f6dfbcb68d70c1aee72954d`
+For updates, choose **Engines → Check for updates** or **Rekenprogramma’s → Controleer op updates**. The built-in updater verifies the publisher signature automatically. For a manual installation, use the application ZIP on the release page.
 
 The package includes data credits and upstream software notices. No project-wide open-source licence has been selected.
 
